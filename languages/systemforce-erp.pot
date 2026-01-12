@@ -1,0 +1,136 @@
+# SystemForce ERP Translation Template
+# Copyright (C) 2024 SystemForce
+# This file is distributed under the same license as the SystemForce ERP package.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: SystemForce ERP 5.4.0\n"
+"Report-Msgid-Bugs-To: support@systemforce.ng\n"
+"POT-Creation-Date: 2026-01-08 00:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: includes/class-sf-api-middleware.php
+msgid "Rate limit exceeded. Maximum %d requests per %d seconds."
+msgstr ""
+
+#: includes/class-sf-api-middleware.php
+msgid "Validation failed"
+msgstr ""
+
+#: includes/class-sf-api-middleware.php
+msgid "%s is required"
+msgstr ""
+
+#: includes/class-sf-api-middleware.php
+msgid "%s must be a %s"
+msgstr ""
+
+#: includes/class-sf-api-middleware.php
+msgid "%s must be one of: %s"
+msgstr ""
+
+#: includes/class-sf-api-middleware.php
+msgid "%s must be at least %s"
+msgstr ""
+
+#: includes/class-sf-exceptions.php
+msgid "Validation failed"
+msgstr ""
+
+#: includes/class-sf-exceptions.php
+msgid "Authentication required"
+msgstr ""
+
+#: includes/class-sf-exceptions.php
+msgid "Access denied"
+msgstr ""
+
+#: includes/class-sf-exceptions.php
+msgid "%s with ID %s not found"
+msgstr ""
+
+#: includes/class-sf-exceptions.php
+msgid "%s not found"
+msgstr ""
+
+#: includes/class-sf-exceptions.php
+msgid "Rate limit exceeded. Please try again in %d seconds."
+msgstr ""
+
+#: includes/class-sf-exceptions.php
+msgid "An unexpected error occurred"
+msgstr ""
+
+#: Common messages
+msgid "Permission denied"
+msgstr ""
+
+msgid "Not found"
+msgstr ""
+
+msgid "Invalid request"
+msgstr ""
+
+msgid "Unauthorized"
+msgstr ""
+
+msgid "Order not found"
+msgstr ""
+
+msgid "Lead not found"
+msgstr ""
+
+msgid "User not found"
+msgstr ""
+
+msgid "Commission not found"
+msgstr ""
+
+msgid "Missing required fields"
+msgstr ""
+
+msgid "Invalid data"
+msgstr ""
+
+msgid "Operation failed"
+msgstr ""
+
+msgid "Not a delivery agent"
+msgstr ""
+
+msgid "Payment not found"
+msgstr ""
+
+msgid "Batch not found"
+msgstr ""
+
+msgid "Queue item not found"
+msgstr ""
+
+msgid "Callback time must be in the future"
+msgstr ""
+
+msgid "Callback time cannot be more than 30 days in the future"
+msgstr ""
+
+msgid "Period start must be before period end"
+msgstr ""
+
+msgid "Maker-checker violation: cannot approve own batch"
+msgstr ""
+
+msgid "Account number must be 10 digits"
+msgstr ""
+
+msgid "Failed to confirm deposit"
+msgstr ""
+
+msgid "Transactions must be an array"
+msgstr ""

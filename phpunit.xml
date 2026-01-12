@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<phpunit
+    bootstrap="tests/bootstrap.php"
+    backupGlobals="false"
+    colors="true"
+    convertErrorsToExceptions="true"
+    convertNoticesToExceptions="true"
+    convertWarningsToExceptions="true"
+    >
+    <testsuites>
+        <testsuite name="SystemForce ERP Unit Tests">
+            <directory prefix="test-" suffix=".php">./tests/Unit/</directory>
+        </testsuite>
+        <testsuite name="SystemForce ERP Integration Tests">
+            <directory prefix="test-" suffix=".php">./tests/Integration/</directory>
+        </testsuite>
+    </testsuites>
+    <coverage>
+        <include>
+            <directory suffix=".php">./includes</directory>
+        </include>
+        <exclude>
+            <directory suffix=".php">./includes/*-schema.php</directory>
+        </exclude>
+        <report>
+            <clover outputFile="coverage/clover.xml"/>
+            <html outputDirectory="coverage/html"/>
+        </report>
+    </coverage>
+    <php>
+        <const name="WP_TESTS_MULTISITE" value="0"/>
+    </php>
+</phpunit>
